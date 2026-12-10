@@ -29,7 +29,7 @@ const CONFIG = {
 
   // Redes sociales
   youtube: "https://www.youtube.com/@ChillYCholl",
-  spotify: "https://open.spotify.com/user/31utxnm3l6d4djarlssf5k62oen4?si=bfab1119d8944ad1",
+  spotify: "",
   instagram: "https://www.instagram.com/chillycholl/",
   instagramUsuario: "@chillycholl",
 
@@ -385,10 +385,11 @@ function pintarEpisodio(id) {
   const siguiente = EPISODIOS[i + 1];
 
   const botones = [
-    youtubeId(ep.youtube) ? `<a class="btn" href="${esc(urlSegura(ep.youtube))}" target="_blank" rel="noopener">Ver en YouTube</a>` : "",
-    spotifyEmbed(ep.spotify) ? `<a class="btn btn--ghost" href="${esc(urlSegura(ep.spotify))}" target="_blank" rel="noopener">Abrir en Spotify</a>` : "",
-    `<button class="btn btn--ghost" type="button" data-share="${esc(ep.titulo)}">Compartir</button>`
-  ].join("");
+  `<a class="btn" href="${esc(urlSegura(ep.youtube || CONFIG.youtube))}" target="_blank" rel="noopener">Ver episodio</a>`,
+  spotifyEmbed(ep.spotify)
+    ? `<a class="btn btn--ghost" href="${esc(urlSegura(ep.spotify))}" target="_blank" rel="noopener">Abrir en Spotify</a>`
+    : ""
+].join("");
 
   const temas = (ep.temas && ep.temas.length)
     ? `<ul class="chips">${ep.temas.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : "";
