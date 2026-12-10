@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chill y Choll · Videopodcast</title>
+  <meta name="description" content="Chill y Choll es un videopodcast de conversaciones de sofá con la escena creativa valenciana.">
+
+  <!-- Tipografías (Google Fonts). Si no quieres cargar nada externo, borra estas dos líneas. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!--
+    ============================================================
+    CÓMO ESTÁ ORGANIZADA ESTA WEB (léelo antes de tocar nada)
+    ============================================================
+    - Es UNA sola página (index.html) con varias "páginas" dentro:
+      Inicio, Episodios, Episodio individual, Sobre nosotros,
+      Manifiesto y Contacto. Cada una es un bloque <section class="page">.
+    - Los enlaces del tipo href="#/episodios" cambian de página sin recargar.
+    - Los EPISODIOS, los enlaces a redes, el correo y el MANIFIESTO
+      NO se editan aquí: están al principio de script.js.
+    - Los textos de las páginas sí se editan aquí, en este archivo.
+      Busca el comentario "EDITA" para localizarlos rápido.
+  -->
+
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ CABECERA Y MENÚ ============ -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <!-- LOGO: de momento es texto. Cuando tengáis logo, sustituye el contenido del <a>
+           por: <img src="images/logo.png" alt="Chill y Choll" height="40"> -->
+      <a class="logo" href="#/" aria-label="Chill y Choll, ir al inicio">Chill <span>y</span> Choll</a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="#/" data-route="inicio">Inicio</a>
+        <a href="#/episodios" data-route="episodios">Episodios</a>
+        <a href="#/sobre-nosotros" data-route="sobre-nosotros">Sobre nosotros</a>
+        <a href="#/manifiesto" data-route="manifiesto">Manifiesto</a>
+        <a href="#/contacto" data-route="contacto">Contacto</a>
+        <a class="btn" href="#" data-link="spotify">Escuchar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <noscript>
+      <div class="wrap section"><p class="lead">Esta web necesita JavaScript activado para mostrar los contenidos.</p></div>
+    </noscript>
+
+    <!-- ==========================================================
+         PÁGINA: INICIO
+         ========================================================== -->
+    <section class="page" data-page="inicio" hidden>
+
+      <!-- 1. PORTADA (hero) · EDITA el texto y la foto images/hero.jpg -->
+      <div class="section">
+        <div class="wrap split split--center">
+          <div class="stack-lg">
+            <h1 class="display">Chill y Choll</h1>
+            <p class="lead">Un videopodcast desde el sofá con la gente que mueve la escena creativa de Valencia. Conversaciones cercanas, informales y un poco caóticas.</p>
+            <div class="actions">
+              <a class="btn" href="#" data-link="youtube">Ver en YouTube</a>
+              <a class="btn btn--ghost" href="#" data-link="spotify">Escuchar en Spotify</a>
+              <a class="btn btn--ghost" href="#" data-link="instagram">Instagram</a>
+            </div>
+          </div>
+          <figure class="media" style="--ratio:1 / 1" data-label="Foto del dúo: images/hero.jpg">
+            <img src="images/hero.jpg" alt="Kim y Aaron, el dúo de Chill y Choll">
+          </figure>
+        </div>
+      </div>
+
+      <!-- 2. ÚLTIMO EPISODIO: se rellena solo desde script.js (el último con enlace de YouTube o Spotify) -->
+      <div class="band section">
+        <div class="wrap stack-lg">
+          <div class="stack">
+            <span class="tag">Último episodio</span>
+            <h2 class="h2">Ya en el sofá</h2>
+          </div>
+          <div id="home-ultimo" class="split split--2-1 split--top"></div>
+        </div>
+      </div>
+
+      <!-- 3. QUÉ ES CHILL Y CHOLL · EDITA el texto y la foto images/sofa.jpg -->
+      <div class="section">
+        <div class="wrap split split--center">
+          <figure class="media" style="--ratio:4 / 3" data-label="Foto del sofá: images/sofa.jpg">
+            <img src="images/sofa.jpg" alt="El sofá donde grabamos los episodios">
+          </figure>
+          <div class="stack-lg">
+            <span class="tag">Qué es Chill y Choll</span>
+            <h2 class="h2">Una charla de sofá, pero con los deberes hechos</h2>
+            <p class="p">Artistas, DJs, músicos, fotógrafos, modelos, diseñadores e intérpretes de Valencia nos cuentan su trabajo, sus procesos, sus referentes y sus contradicciones. Preparamos cada episodio a conciencia, pero lo grabamos con la naturalidad de una conversación entre amigos.</p>
+            <ul class="chips">
+              <li>Entrevistas</li>
+              <li>Divulgación</li>
+              <li>Humor y tertulia</li>
+              <li>Cultura popular y digital</li>
+            </ul>
+            <div><a class="btn btn--ghost" href="#/sobre-nosotros">Más sobre el proyecto</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. TEMPORADA 1: tarjetas generadas desde la lista EPISODIOS de script.js -->
+      <div class="band section">
+        <div class="wrap stack-lg">
+          <div class="stack">
+            <span class="tag">Temporada 1</span>
+            <h2 class="h2">Seis invitados, un sofá</h2>
+            <p class="p">Un episodio nuevo cada dos semanas, en YouTube y Spotify.</p>
+          </div>
+          <div id="home-temporada" class="grid grid--cards"></div>
+          <div id="home-extras" class="grid grid--duo"></div>
+          <div><a class="btn btn--ghost" href="#/episodios">Ver todos los episodios</a></div>
+        </div>
+      </div>
+
+      <!-- 5. AVANCE DE "SOBRE NOSOTROS" · EDITA textos y fotos images/kim.jpg e images/aaron.jpg -->
+      <div class="section">
+        <div class="wrap stack-lg">
+          <div class="stack">
+            <span class="tag">Sobre nosotros</span>
+            <h2 class="h2">Kim y Aaron, el dúo</h2>
+          </div>
+          <div class="grid grid--duo">
+            <article class="stack">
+              <figure class="media" style="--ratio:4 / 3" data-label="Foto de Kim: images/kim.jpg">
+                <img src="images/kim.jpg" alt="Kim, Chill">
+              </figure>
+              <h3 class="h3">Kim · Chill</h3>
+              <p class="p">La parte teóricamente más tranquila del dúo. Escucha, pregunta y mantiene el sofá en pie (o lo intenta).</p>
+            </article>
+            <article class="stack">
+              <figure class="media" style="--ratio:4 / 3" data-label="Foto de Aaron: images/aaron.jpg">
+                <img src="images/aaron.jpg" alt="Aaron, Choll">
+              </figure>
+              <h3 class="h3">Aaron · Choll</h3>
+              <p class="p">Caos, intensidad y energía imprevisible. Si algo se desmadra en la grabación, probablemente ha sido idea suya.</p>
+            </article>
+          </div>
+          <div class="callout">
+            <p class="p">"Choll" es una palabra que usamos desde hace tiempo para todo lo contrario de "chill". De ese contraste sale el nombre, y también buena parte del programa.</p>
+            <a class="btn btn--ghost" href="#/sobre-nosotros">Leer más sobre nosotros</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. MANIFIESTO (versión corta): se rellena desde la lista MANIFIESTO de script.js -->
+      <div class="band band--dark section">
+        <div class="wrap stack-lg">
+          <span class="tag">Manifiesto</span>
+          <div id="home-manifiesto" class="manifesto-short"></div>
+          <div><a class="btn" href="#/manifiesto">Leer el manifiesto</a></div>
+        </div>
+      </div>
+
+      <!-- 7. PARA INVITADOS · EDITA los pasos si cambia vuestra forma de trabajar -->
+      <div class="section">
+        <div class="wrap stack-lg">
+          <div class="stack">
+            <span class="tag">Para invitados</span>
+            <h2 class="h2">¿Quieres sentarte en el sofá?</h2>
+            <p class="p">El sofá es un espacio seguro: nada se fuerza y los temas se hablan antes de grabar.</p>
+          </div>
+          <ol class="steps">
+            <li><span class="meta">Paso 1</span><h3 class="h3">Café previo</h3><p class="p">Nos conocemos y te explicamos cómo funciona el videopodcast.</p></li>
+            <li><span class="meta">Paso 2</span><h3 class="h3">Acordamos los temas</h3><p class="p">Qué quieres tratar, qué prefieres evitar y qué proyecto te gustaría incluir.</p></li>
+            <li><span class="meta">Paso 3</span><h3 class="h3">Grabamos en el sofá</h3><p class="p">Con la bebida que elijas, con o sin alcohol.</p></li>
+            <li><span class="meta">Paso 4</span><h3 class="h3">Publicamos</h3><p class="p">El episodio sale en YouTube y Spotify, y lo movemos por Instagram.</p></li>
+          </ol>
+          <div><a class="btn" href="#/contacto">Proponer un invitado o invitada</a></div>
+        </div>
+      </div>
+
+      <!-- 8. INSTAGRAM: las 6 fotos son images/insta-1.jpg ... images/insta-6.jpg -->
+      <div class="band section">
+        <div class="wrap stack-lg">
+          <div class="stack">
+            <span class="tag">Instagram</span>
+            <h2 class="h2">Síguenos en <span data-text="instagramUsuario">@tu_usuario</span></h2>
+          </div>
+          <div id="home-instagram" class="grid grid--ig"></div>
+          <div><a class="btn btn--ghost" href="#" data-link="instagram">Seguir en Instagram</a></div>
+        </div>
+      </div>
+
+      <!-- 9. LLAMADA A CONTACTAR -->
+      <div class="section">
+        <div class="wrap callout callout--big">
+          <div class="stack">
+            <h2 class="h2">Escríbenos</h2>
+            <p class="p">Para proponer invitados, colaborar o simplemente saludar.</p>
+          </div>
+          <a class="btn" href="#/contacto">Ir a contacto</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         PÁGINA: EPISODIOS (lista completa generada desde script.js)
+         ========================================================== -->
+    <section class="page" data-page="episodios" hidden>
+      <div class="section">
+        <div class="wrap stack-lg">
+          <div class="stack">
+            <span class="tag">Temporada 1</span>
+            <h1 class="h1">Episodios</h1>
+            <p class="lead">Todo lo que ha pasado (y lo que va a pasar) en el sofá.</p>
+          </div>
+          <div id="lista-episodios" class="grid grid--cards"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         PÁGINA: EPISODIO INDIVIDUAL (se genera desde script.js según el enlace #/episodio/ID)
+         ========================================================== -->
+    <section class="page" data-page="episodio" hidden>
+      <div id="episodio-detalle"></div>
+    </section>
+
+    <!-- ==========================================================
+         PÁGINA: SOBRE NOSOTROS · EDITA textos y fotos
+         ========================================================== -->
+    <section class="page" data-page="sobre-nosotros" hidden>
+
+      <div class="section">
+        <div class="wrap stack-lg">
+          <div class="stack">
+            <span class="tag">Sobre nosotros</span>
+            <h1 class="h1">Kim y Aaron</h1>
+            <p class="lead">Dos amigos, un sofá y muchas ganas de conocer a la gente creativa de Valencia.</p>
+          </div>
+          <figure class="media" style="--ratio:2 / 1" data-label="Foto grande del dúo: images/dueto-grande.jpg">
+            <img src="images/dueto-grande.jpg" alt="Kim y Aaron en el sofá">
+          </figure>
+        </div>
+      </div>
+
+      <!-- El nombre -->
+      <div class="band section">
+        <div class="wrap stack-lg">
+          <div class="stack">
+            <span class="tag">El nombre</span>
+            <h2 class="h2">Chill y Choll</h2>
+          </div>
+          <div class="grid grid--duo">
+            <article class="box stack">
+              <p class="giant">Chill</p>
+              <p class="p">Calma, escucha y buen rollo. La parte teóricamente más tranquila de la ecuación.</p>
+            </article>
+            <article class="box stack">
+              <p class="giant">Choll</p>
+              <p class="p">Una palabra que usamos desde hace tiempo para referirnos a todo lo contrario de chill: caos, intensidad y energía imprevisible.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quiénes somos -->
+      <div class="section">
+        <div class="wrap stack-lg">
+          <div class="stack">
+            <span class="tag">Quiénes somos</span>
+            <h2 class="h2">Nuestra química es parte del programa</h2>
+          </div>
+          <div class="grid grid--duo">
+            <article class="profile">
+              <figure class="media" style="--ratio:4 / 5" data-label="Kim: images/kim.jpg">
+                <img src="images/kim.jpg" alt="Kim, Chill">
+              </figure>
+              <div class="stack">
+                <h3 class="h3">Kim · Chill</h3>
+                <span class="meta">Dirección, presentación, producción e investigación</span>
+                <p class="p">Escribe aquí una bio de tres o cuatro líneas: a qué te dedicas, qué te flipa y por qué haces este programa.</p>
+              </div>
+            </article>
+            <article class="profile">
+              <figure class="media" style="--ratio:4 / 5" data-label="Aaron: images/aaron.jpg">
+                <img src="images/aaron.jpg" alt="Aaron, Choll">
+              </figure>
+              <div class="stack">
+                <h3 class="h3">Aaron · Choll</h3>
+                <span class="meta">Dirección, presentación, producción e investigación</span>
+                <p class="p">Escribe aquí una bio de tres o cuatro líneas: a qué te dedicas, qué te flipa y por qué haces este programa.</p>
+              </div>
+            </article>
+          </div>
+          <p class="p narrow">Nuestra relación, nuestra confianza y el contraste entre nuestras personalidades forman parte del contenido. Aquí no hay personajes: hay dos amigos que se conocen demasiado bien.</p>
+        </div>
+      </div>
+
+      <!-- Cómo trabajamos -->
+      <div class="band section">
+        <div class="wrap stack-lg">
+          <div class="stack">
+            <span class="tag">Cómo trabajamos</span>
+            <h2 class="h2">Un espacio seguro, preparado y sin postureo</h2>
+          </div>
+          <div class="grid grid--three">
+            <article class="box stack"><span class="meta">Principio 1</span><h3 class="h3">Investigamos antes</h3><p class="p">Estudiamos el trabajo de cada invitado y preparamos una escaleta flexible. Sin entrevistas rígidas, pero tampoco improvisando desde el desconocimiento.</p></article>
+            <article class="box stack"><span class="meta">Principio 2</span><h3 class="h3">Primero, tu comodidad</h3><p class="p">Antes de grabar quedamos para un café, acordamos qué temas sí y cuáles no, y tú eliges qué beber durante la grabación.</p></article>
+            <article class="box stack"><span class="meta">Principio 3</span><h3 class="h3">Curiosidad y respeto</h3><p class="p">No buscamos confesiones forzadas ni polémicas a costa de nadie. Queremos conversaciones interesantes desde la confianza.</p></article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Equipo y colaboraciones · EDITA cuando se concreten los roles -->
+      <div class="section">
+        <div class="wrap split split--top">
+          <div class="stack-lg">
+            <span class="tag">Equipo y colaboraciones</span>
+            <h2 class="h2">Quién hace esto posible</h2>
+            <p class="p">Algunas funciones están todavía por concretar. Si quieres colaborar, escríbenos.</p>
+            <div><a class="btn" href="#/contacto">Escríbenos</a></div>
+          </div>
+          <div class="rows">
+            <div class="row"><span class="meta">Dirección y presentación</span><span class="p">Kim y Aaron</span></div>
+            <div class="row"><span class="meta">Investigación y preparación editorial</span><span class="p">Kim y Aaron</span></div>
+            <div class="row"><span class="meta">Animación de cabecera</span><span class="p">Sophie</span></div>
+            <div class="row"><span class="meta">Jingle</span><span class="p">Por definir</span></div>
+            <div class="row"><span class="meta">Logotipo e identidad</span><span class="p">Por definir</span></div>
+            <div class="row"><span class="meta">Fotografía del shooting</span><span class="p">Por definir</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         PÁGINA: MANIFIESTO (los principios están en la lista MANIFIESTO de script.js)
+         ========================================================== -->
+    <section class="page" data-page="manifiesto" hidden>
+      <div class="band band--dark section">
+        <div class="wrap stack-lg">
+          <div class="stack">
+            <span class="tag">Manifiesto</span>
+            <h1 class="display">Lo que creemos</h1>
+          </div>
+          <div id="manifiesto-lista" class="manifesto-list"></div>
+          <div class="actions">
+            <a class="btn" href="#/episodios">Ver los episodios</a>
+            <a class="btn btn--ghost" href="#/sobre-nosotros">Sobre nosotros</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         PÁGINA: CONTACTO
+         El formulario abre el programa de correo del visitante (funciona en GitHub Pages
+         sin servidor). Si preferís recibir los mensajes sin abrir el correo, mirad
+         "formularioUrl" en script.js.
+         ========================================================== -->
+    <section class="page" data-page="contacto" hidden>
+      <div class="section">
+        <div class="wrap split split--top">
+          <div class="stack-lg">
+            <span class="tag">Contacto</span>
+            <h1 class="h1">Escríbenos</h1>
+            <p class="lead">Para proponer invitados, colaborar o simplemente saludar.</p>
+            <p class="p"><strong>Correo:</strong> <a href="#" data-mail><span data-text="correo">tu-correo@ejemplo.com</span></a><br>
+              <strong>Instagram:</strong> <a href="#" data-link="instagram"><span data-text="instagramUsuario">@tu_usuario</span></a></p>
+            <div class="actions">
+              <a class="btn btn--ghost" href="#" data-link="youtube">YouTube</a>
+              <a class="btn btn--ghost" href="#" data-link="spotify">Spotify</a>
+              <a class="btn btn--ghost" href="#" data-link="instagram">Instagram</a>
+            </div>
+          </div>
+
+          <form class="form" id="form-contacto" novalidate>
+            <label class="field">Nombre
+              <input type="text" id="f-nombre" name="nombre" autocomplete="name" required>
+            </label>
+            <label class="field">Correo
+              <input type="email" id="f-correo" name="correo" autocomplete="email" required>
+            </label>
+            <label class="field">Motivo
+              <select id="f-motivo" name="motivo">
+                <option>Proponer un invitado o invitada</option>
+                <option>Colaboración</option>
+                <option>Prensa</option>
+                <option>Otro</option>
+              </select>
+            </label>
+            <label class="field">Mensaje
+              <textarea id="f-mensaje" name="mensaje" rows="5" required></textarea>
+            </label>
+            <div class="actions"><button class="btn" type="submit">Enviar</button></div>
+            <p class="p" id="form-estado" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="site-footer">
+    <div class="wrap stack-lg">
+      <div class="footer-grid">
+        <div class="stack">
+          <p class="logo logo--footer">Chill <span>y</span> Choll</p>
+          <p class="p">Videopodcast de conversaciones de sofá con la escena creativa valenciana.</p>
+        </div>
+        <div class="stack-sm">
+          <span class="tag">Navegar</span>
+          <a href="#/">Inicio</a>
+          <a href="#/episodios">Episodios</a>
+          <a href="#/sobre-nosotros">Sobre nosotros</a>
+          <a href="#/manifiesto">Manifiesto</a>
+          <a href="#/contacto">Contacto</a>
+        </div>
+        <div class="stack-sm">
+          <span class="tag">Redes</span>
+          <a href="#" data-link="youtube">YouTube</a>
+          <a href="#" data-link="spotify">Spotify</a>
+          <a href="#" data-link="instagram">Instagram</a>
+        </div>
+        <div class="stack-sm">
+          <span class="tag">Créditos</span>
+          <p class="p">Animación: Sophie</p>
+          <p class="p">Jingle: por definir</p>
+          <p class="p">Fotografía: por definir</p>
+        </div>
+      </div>
+      <p class="p small">© <span id="anio">2026</span> Chill y Choll</p>
+    </div>
+  </footer>
+
+  <!-- Aviso breve que aparece al copiar el enlace con el botón "Compartir" -->
+  <div class="toast" id="toast" role="status" hidden></div>
+
+</body>
+</html>

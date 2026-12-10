@@ -1,0 +1,29 @@
+CARPETA DE IMAGENES
+===================
+
+Sube aqui tus fotos con EXACTAMENTE estos nombres (o cambia los nombres en
+index.html y en la lista EPISODIOS de script.js).
+
+Mientras una foto no exista, la web muestra un recuadro gris discontinuo con el
+nombre del archivo que falta. En cuanto subas el archivo, aparece sola.
+
+PORTADA E INICIO
+  hero.jpg           Foto del duo para la portada (cuadrada, mejor 1200 x 1200)
+  sofa.jpg           El sofa / espacio de grabacion (horizontal 4:3, 1200 x 900)
+  kim.jpg            Retrato de Kim (vertical 4:5, 800 x 1000)
+  aaron.jpg          Retrato de Aaron (vertical 4:5, 800 x 1000)
+  dueto-grande.jpg   Foto panoramica del duo para Sobre nosotros (2:1, 2000 x 1000)
+  insta-1.jpg ... insta-6.jpg   Seis imagenes cuadradas para la rejilla de Instagram
+
+EPISODIOS (los nombres se definen en script.js, campo "foto")
+  ep-intro.jpg       Miniatura del episodio INTRO
+  ep-01.jpg ... ep-06.jpg   Foto de cada invitado (cuadrada, mejor 1000 x 1000)
+  ep-cierre.jpg      Miniatura del episodio de cierre
+  ep-01-galeria-1.jpg, ep-01-galeria-2.jpg ...   Galeria opcional de cada episodio
+
+CONSEJOS
+  - Formato JPG o WebP. Que cada foto pese menos de 500 KB para que la web cargue rapido
+    (puedes comprimirlas gratis en squoosh.app).
+  - Usa minusculas, sin espacios, sin tildes y sin enes en los nombres de archivo.
+  - Cuando tengais logo, guardalo aqui como logo.png y sigue el comentario del
+    encabezado de index.html.
