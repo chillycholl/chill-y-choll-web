@@ -24,19 +24,16 @@
    1) DATOS GENERALES · EDITA los enlaces con los vuestros
    ===================================================================== */
 const CONFIG = {
-  // Correo al que llegan los mensajes del formulario de contacto
-  correo: "tu-correo@ejemplo.com",
+  // Correo de contacto
+  correo: "chillychollcontacto@gmail.com",
 
-  // Redes (copia la dirección completa desde el navegador)
-  youtube: "https://www.youtube.com/@TU_CANAL",
-  spotify: "https://open.spotify.com/show/TU_PROGRAMA",
-  instagram: "https://www.instagram.com/TU_USUARIO",
-  instagramUsuario: "@tu_usuario",
+  // Redes sociales
+  youtube: "https://www.youtube.com/@ChillYCholl",
+  spotify: "https://open.spotify.com/user/31utxnm3l6d4djarlssf5k62oen4?si=bfab1119d8944ad1",
+  instagram: "https://www.instagram.com/chillycholl/",
+  instagramUsuario: "@chillycholl",
 
-  // OPCIONAL: formulario sin abrir el correo.
-  // 1. Crea una cuenta gratis en https://formspree.io y un formulario nuevo.
-  // 2. Pega aquí la dirección que te dan, algo como "https://formspree.io/f/abcdwxyz".
-  // Si lo dejas vacío (""), el botón Enviar abre el programa de correo del visitante.
+  // Déjalo vacío mientras el formulario funcione mediante correo
   formularioUrl: ""
 };
 
