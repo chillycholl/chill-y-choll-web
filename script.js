@@ -89,7 +89,6 @@ const MANIFIESTO = [
      invitado     nombre de la persona invitada
      disciplina   a qué se dedica (DJ, fotógrafa...)
      fecha        "12 de enero de 2027" o "Próximamente"
-     duracion *   "58 min"
      resumen      frase corta para tarjetas y para la entradilla
      descripcion* texto largo de la ficha del episodio
      temas *      lista de temas entre corchetes
@@ -115,7 +114,6 @@ const EPISODIOS = [
     invitado: "Kim y Aaron",
     disciplina: "Presentación del videopodcast",
     fecha: "Próximamente",
-    duracion: "30 min aprox.",
     resumen: "Nos presentamos, explicamos nuestra relación, el significado del nombre y qué queremos hacer con el proyecto.",
     foto: "images/ep-intro.jpg",
     youtube: "",
@@ -131,7 +129,6 @@ const EPISODIOS = [
     invitado: "Nombre del invitado/a 1",
     disciplina: "DJ, fotógrafa, diseñador...",
     fecha: "Próximamente",
-    duracion: "60 min",
     resumen: "Una frase corta que cuente de qué va la conversación y por qué merece la pena.",
     descripcion: "Descripción más larga del episodio: temas que salen, anécdotas, referencias. Sirve también para YouTube y Spotify.",
     temas: ["Tema 1", "Tema 2", "Tema 3"],
@@ -262,7 +259,7 @@ function imagen(src, alt, ratio, etiqueta) {
 }
 
 function metaEpisodio(ep) {
-  return [ep.numero, ep.fecha, ep.duracion].filter(Boolean).map(esc).join(" · ");
+  return [ep.numero, ep.fecha].filter(Boolean).map(esc).join(" · ");
 }
 
 /* ---------- Reproductores ---------- */
