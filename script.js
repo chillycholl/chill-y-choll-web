@@ -92,7 +92,6 @@ const MANIFIESTO = [
      resumen      frase corta para tarjetas y para la entradilla
      descripcion* texto largo de la ficha del episodio
      temas *      lista de temas entre corchetes
-     capitulos *  lista de {tiempo, texto} para el minutado
      bio *        biografía corta del invitado
      enlaces *    lista de {texto, url} con las redes o proyectos del invitado
      foto         foto del invitado (images/ep-01.jpg)
@@ -110,11 +109,11 @@ const EPISODIOS = [
     id: "intro",
     tipo: "intro",
     numero: "INTRO",
-    titulo: "INTRO: quiénes somos y qué venimos a hacer",
+    titulo: "INTRO: ???",
     invitado: "Kim y Aaron",
-    disciplina: "Presentación del videopodcast",
+    disciplina: "???",
     fecha: "Próximamente",
-    resumen: "Nos presentamos, explicamos nuestra relación, el significado del nombre y qué queremos hacer con el proyecto.",
+    resumen: "???",
     foto: "images/ep-intro.jpg",
     youtube: "",
     spotify: ""
@@ -125,24 +124,18 @@ const EPISODIOS = [
     id: "ep-01",
     tipo: "invitado",
     numero: "Ep. 01",
-    titulo: "Título del episodio 1",
-    invitado: "Nombre del invitado/a 1",
-    disciplina: "DJ, fotógrafa, diseñador...",
+    titulo: "Episodio 1",
+    invitado: "???",
+    disciplina: "DJ",
     fecha: "Próximamente",
-    resumen: "Una frase corta que cuente de qué va la conversación y por qué merece la pena.",
-    descripcion: "Descripción más larga del episodio: temas que salen, anécdotas, referencias. Sirve también para YouTube y Spotify.",
-    temas: ["Tema 1", "Tema 2", "Tema 3"],
-    capitulos: [
-      { tiempo: "00:00", texto: "Presentación del invitado/a" },
-      { tiempo: "10:00", texto: "Trabajo y procesos" },
-      { tiempo: "30:00", texto: "Referentes y opiniones" },
-      { tiempo: "45:00", texto: "Anécdotas y cierre" }
-    ],
-    bio: "Biografía corta del invitado/a en tres líneas.",
+    resumen: "???",
+    //descripcion: "Descripción más larga del episodio: temas que salen, anécdotas, referencias. Sirve también para YouTube y Spotify.",
+    //temas: ["Tema 1", "Tema 2", "Tema 3"],
+    /*bio: "Biografía corta del invitado/a en tres líneas.",
     enlaces: [
       { texto: "Instagram", url: "https://www.instagram.com/" },
       { texto: "Web o portfolio", url: "https://www.ejemplo.com/" }
-    ],
+    ],*/
     foto: "images/ep-01.jpg",
     galeria: ["images/ep-01-galeria-1.jpg", "images/ep-01-galeria-2.jpg", "images/ep-01-galeria-3.jpg"],
     youtube: "",   // ejemplo: "https://www.youtube.com/watch?v=XXXXXXXXXXX"
@@ -152,42 +145,42 @@ const EPISODIOS = [
   /* ---------- EPISODIOS 02 a 06 (versión mínima; añade los campos opcionales cuando quieras) ---------- */
   {
     id: "ep-02", tipo: "invitado", numero: "Ep. 02",
-    titulo: "Título del episodio 2",
-    invitado: "Nombre del invitado/a 2", disciplina: "Disciplina",
+    titulo: "Episodio 2",
+    invitado: "???", disciplina: "Cantante, compositor y performer",
     fecha: "Próximamente",
-    resumen: "Frase corta sobre el episodio.",
+    resumen: "???",
     foto: "images/ep-02.jpg", youtube: "", spotify: ""
   },
   {
     id: "ep-03", tipo: "invitado", numero: "Ep. 03",
-    titulo: "Título del episodio 3",
-    invitado: "Nombre del invitado/a 3", disciplina: "Disciplina",
+    titulo: "Episodio 3",
+    invitado: "???", disciplina: "Diseñadora de moda",
     fecha: "Próximamente",
-    resumen: "Frase corta sobre el episodio.",
+    resumen: "???",
     foto: "images/ep-03.jpg", youtube: "", spotify: ""
   },
   {
     id: "ep-04", tipo: "invitado", numero: "Ep. 04",
     titulo: "Título del episodio 4",
-    invitado: "Nombre del invitado/a 4", disciplina: "Disciplina",
+    invitado: "???", disciplina: "Artista multidisciplinar",
     fecha: "Próximamente",
-    resumen: "Frase corta sobre el episodio.",
+    resumen: "???",
     foto: "images/ep-04.jpg", youtube: "", spotify: ""
   },
   {
     id: "ep-05", tipo: "invitado", numero: "Ep. 05",
     titulo: "Título del episodio 5",
-    invitado: "Nombre del invitado/a 5", disciplina: "Disciplina",
+    invitado: "???", disciplina: "Actriz, locutora y cantante",
     fecha: "Próximamente",
-    resumen: "Frase corta sobre el episodio.",
+    resumen: "???",
     foto: "images/ep-05.jpg", youtube: "", spotify: ""
   },
   {
     id: "ep-06", tipo: "invitado", numero: "Ep. 06",
     titulo: "Título del episodio 6",
-    invitado: "Nombre del invitado/a 6", disciplina: "Disciplina",
+    invitado: "???", disciplina: "???",
     fecha: "Próximamente",
-    resumen: "Frase corta sobre el episodio.",
+    resumen: "???",
     foto: "images/ep-06.jpg", youtube: "", spotify: ""
   },
 
@@ -196,11 +189,11 @@ const EPISODIOS = [
     id: "cierre",
     tipo: "cierre",
     numero: "Cierre",
-    titulo: "Cierre de temporada",
+    titulo: "CIERRE: ???",
     invitado: "Kim y Aaron",
-    disciplina: "Balance de la temporada",
+    disciplina: "???",
     fecha: "Próximamente",
-    resumen: "Comentamos lo ocurrido, recordamos momentos destacados y adelantamos qué viene después.",
+    resumen: "???",
     foto: "images/ep-cierre.jpg",
     youtube: "",
     spotify: ""
@@ -391,10 +384,6 @@ function pintarEpisodio(id) {
   const temas = (ep.temas && ep.temas.length)
     ? `<ul class="chips">${ep.temas.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : "";
 
-  const capitulos = (ep.capitulos && ep.capitulos.length)
-    ? `<div class="stack"><h2 class="h3">Capítulos</h2><ul class="timeline">${
-        ep.capitulos.map((c) => `<li><b>${esc(c.tiempo)}</b><span>${esc(c.texto)}</span></li>`).join("")
-      }</ul></div>` : "";
 
   const enlaces = (ep.enlaces && ep.enlaces.length)
     ? `<div class="links">${ep.enlaces.map((l) =>
@@ -442,7 +431,6 @@ function pintarEpisodio(id) {
             ${ep.descripcion ? `<p class="p">${esc(ep.descripcion)}</p>` : ""}
           </div>
           ${temas}
-          ${capitulos}
           ${spotifyHTML(ep)}
         </div>
         <aside class="guest">
