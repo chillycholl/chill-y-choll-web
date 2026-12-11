@@ -450,10 +450,10 @@ function pintarEpisodio(id) {
       <div class="wrap stack-lg">
         <span class="tag">Créditos</span>
         <div class="credits">
-          <div><span class="meta">Dirección y presentación</span><p class="p">Kim y Aaron</p></div>
-          <div><span class="meta">Animación de cabecera</span><p class="p">Sophie</p></div>
-          <div><span class="meta">Jingle</span><p class="p">Por definir</p></div>
-          <div><span class="meta">Grabación y edición</span><p class="p">Por definir</p></div>
+          <div><span class="meta">Dirección y presentación</span><p class="p">Kimberly Bechtloff y Aaron Sáez</p></div>
+          <div><span class="meta">Columnista de la casa</span><p class="p">D. Valenzuela @danielaavalenzuelaa02</p></div>
+          <div><span class="meta">Animación de cabecera</span><p class="p">Sophia Santos @sophiavainilla3d</p></div>
+          <div><span class="meta">Fotografía del shooting</span><p class="p">Lucia Soler @noxoles</p></div>
         </div>
       </div>
     </section>
