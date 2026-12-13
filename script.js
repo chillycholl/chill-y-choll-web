@@ -60,7 +60,7 @@ const MANIFIESTO = [
     texto: "Queremos visibilizar el talento creativo y emergente de Valencia, sin postureo."
   },
   {
-    titulo: "Reírnos también de nosotros.",
+    titulo: "Reírnos también de nosotras.",
     texto: "Humor, ironía y un caos más o menos controlado."
   }
 ];
@@ -496,12 +496,12 @@ function revisarImagenes() {
 }
 
 /* ---------- Navegación entre páginas (sin recargar) ----------
-   Direcciones:  #/  ·  #/episodios  ·  #/episodio/ep-01  ·  #/sobre-nosotros  ·  #/manifiesto  ·  #/contacto */
+   Direcciones:  #/  ·  #/episodios  ·  #/episodio/ep-01  ·  #/sobre-nosotras  ·  #/manifiesto  ·  #/contacto */
 const TITULOS = {
   "inicio": "Chill y Choll · Videopodcast",
   "episodios": "Episodios · Chill y Choll",
   "episodio": "Episodio · Chill y Choll",
-  "sobre-nosotros": "Sobre nosotros · Chill y Choll",
+  "sobre-nosotras": "Sobre nosotras · Chill y Choll",
   "manifiesto": "Manifiesto · Chill y Choll",
   "contacto": "Contacto · Chill y Choll"
 };

@@ -12,7 +12,7 @@ PORTADA E INICIO
   sofa.jpg           El sofa / espacio de grabacion (horizontal 4:3, 1200 x 900)
   kim.jpg            Retrato de Kim (vertical 4:5, 800 x 1000)
   aaron.jpg          Retrato de Aaron (vertical 4:5, 800 x 1000)
-  dueto-grande.jpg   Foto panoramica del duo para Sobre nosotros (2:1, 2000 x 1000)
+  dueto-grande.jpg   Foto panoramica del duo para Sobre nosotras (2:1, 2000 x 1000)
   insta-1.jpg ... insta-6.jpg   Seis imagenes cuadradas para la rejilla de Instagram
 
 EPISODIOS (los nombres se definen en script.js, campo "foto")
