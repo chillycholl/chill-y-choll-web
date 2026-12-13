@@ -8,15 +8,15 @@
 
 :root {
   /* Colores */
-  --bg: #F4F2EE;          /* fondo general (crema) */
-  --white: #FFFFFF;       /* fondo de las bandas claras */
+  --bg: #d8490c;          /* fondo general (crema) */
+  --white: #8814b3;       /* fondo de las bandas claras */
   --ink: #1A1A1A;         /* texto y bordes */
-  --text: #3A3A3A;        /* texto de párrafo */
-  --meta: #5A5A5A;        /* texto pequeño */
-  --accent: #C2351A;      /* color de acento (rojo ladrillo) */
+  --text: #2f2f2f;        /* texto de párrafo */
+  --meta: #373737;        /* texto pequeño */
+  --accent: #DAD7D0;      /* color de acento (rojo ladrillo) */
   --accent-soft: #FF7A5C; /* acento sobre fondo oscuro */
   --tint: #DAD7D0;        /* fondo de los huecos de imagen */
-  --line: #BDB9B0;        /* líneas finas */
+  --line: #822323;        /* líneas finas */
 
   /* Tipografías */
   --font-body: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
