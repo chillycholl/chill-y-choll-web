@@ -45,7 +45,7 @@ const CONFIG = {
 const MANIFIESTO = [
   {
     titulo: "Dar foco a la escena de aquí",
-    texto: "Valencia está llena de personas haciendo cosas increíbles que más gente debería ver. Nos sentamos con ellas para que su trabajo, sus procesos y sus historias tengan un lugar donde contarse, y para que, si crecemos, haber pasado por aquí les abra oportunidades."
+    texto: "Valencia está llena de personas haciendo cosas increíbles que más gente debería ver. Nos sentamos con ellas para que su trabajo, sus procesos y sus historias tengan un lugar donde contarse. Para que, si crecemos, haber pasado por aquí les abra oportunidades."
   },
   {
     titulo: "Nada tiene sentido, así que juega",
