@@ -231,6 +231,13 @@ h1, h2, h3, p { margin: 0; overflow-wrap: break-word; }
 .manifesto-item { display: flex; gap: clamp(14px, 3vw, 24px); padding: 28px 0; border-top: 1px solid #5A5A5A; }
 .manifesto-item b { flex: 0 0 auto; min-width: 2ch; font: 700 1.25rem/1.4 var(--font-display); color: var(--accent-soft); }
 .manifesto-item .h3 { margin-bottom: 8px; color: var(--bg); }
+.manifesto-title { font-size: clamp(1.9rem, 5.5vw, 3.25rem); line-height: 1.1; max-width: 960px; }
+.manifesto-title span { display: block; margin-top: 12px; color: #D8D5CE; }
+.manifesto-intro { max-width: 960px; }
+.manifesto-intro .lead { font-size: clamp(1.15rem, 2.6vw, 1.5rem); color: #fff; }
+.manifesto-item:last-child { border-bottom: 1px solid #5A5A5A; }
+.manifesto-cierre .cierre-titulo { font: 700 clamp(1.6rem, 5.5vw, 2.75rem)/1.15 var(--font-display); color: var(--bg); }
+.manifesto-cierre .lead { color: #D8D5CE; }
 
 /* Ficha de episodio */
 .crumbs { padding-top: 24px; }

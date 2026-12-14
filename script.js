@@ -44,24 +44,16 @@ const CONFIG = {
    ===================================================================== */
 const MANIFIESTO = [
   {
-    titulo: "Conversar, no interrogar.",
-    texto: "Venimos con curiosidad, no a sacar confesiones ni a montar polémicas a costa de nadie."
+    titulo: "Dar foco a la escena de aquí",
+    texto: "Valencia está llena de gente haciendo cosas increíbles que más gente debería ver. Nos sentamos con ellas para que su trabajo, sus procesos y sus historias tengan un lugar donde contarse, y para que, si crecemos, haber pasado por aquí les abra oportunidades."
   },
   {
-    titulo: "Preparados, pero sin guion rígido.",
-    texto: "Investigamos a cada invitado y llevamos una escaleta flexible. Improvisar desde el desconocimiento no mola."
+    titulo: "Nada tiene sentido, así que juega",
+    texto: "Hacemos primero y perfeccionamos después. Menos solemnidad, más humor, más riesgo. La diversión como modo de vida."
   },
   {
-    titulo: "Tu comodidad, primero.",
-    texto: "Antes de grabar nos tomamos un café y acordamos qué temas sí y cuáles no. El sofá es un espacio seguro."
-  },
-  {
-    titulo: "Dar foco a la escena de aquí.",
-    texto: "Queremos visibilizar el talento creativo y emergente de Valencia, sin postureo."
-  },
-  {
-    titulo: "Reírnos también de nosotras.",
-    texto: "Humor, ironía y un caos más o menos controlado."
+    titulo: "La autenticidad es magnética",
+    texto: "Aquí se viene a ser uno mismo. Sin confesiones forzadas ni polémicas a costa de nadie: las mejores conversaciones salen desde la confianza, el respeto y las ganas de pasarlo bien."
   }
 ];
 
