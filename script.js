@@ -313,7 +313,7 @@ function pintarInicio() {
         <div class="stack">
           <span class="meta">Muy pronto</span>
           <h3 class="h3">Todavía estamos preparando el primer episodio jeje...</h3>
-          <p class="p">Síguenos en Instagram para enterarte de cuándo sale!!</p>
+          <p class="p">¡¡Síguenos en Instagram para enterarte de cuándo sale!!</p>
         </div>
         <div class="actions"><a class="btn" href="#" data-link="instagram">Ir a Instagram</a></div>
       </div>`;
