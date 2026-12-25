@@ -101,7 +101,7 @@ h1, h2, h3, p { margin: 0; overflow-wrap: break-word; }
   background: var(--ink); color: var(--bg); border: 2px solid var(--ink); border-radius: 999px;
   font: 600 .9375rem/1.2 var(--font-body); text-decoration: none;
 }
-.btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:hover { background: var(--accent); border-color: var(--accent); color: var(--ink); }
 .btn--ghost { background: transparent; color: var(--ink); }
 .btn--ghost:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
 .band--dark .btn, .site-footer .btn { background: var(--bg); color: var(--ink); border-color: var(--bg); }
