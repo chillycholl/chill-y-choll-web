@@ -262,7 +262,7 @@ h1, h2, h3, p { margin: 0; overflow-wrap: break-word; }
 }
 .field input, .field select { min-height: 48px; }
 .field textarea { resize: vertical; min-height: 120px; }
-.field .is-invalid { border-color: var(--accent); }
+.field .is-invalid { border-color: #d60000; background: #ffe3e3; }
 
 /* Pie */
 .site-footer { background: var(--ink); color: var(--bg); padding: 64px 0 32px; margin-top: 0; }
@@ -282,3 +282,4 @@ h1, h2, h3, p { margin: 0; overflow-wrap: break-word; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
